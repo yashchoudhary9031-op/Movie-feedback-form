@@ -1,0 +1,255 @@
+<html lang="en">
+<head>
+    <title>Feedback Form</title>
+
+    <style>
+        body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+    background-image: url("image1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+        .form-box {
+            background-color: white;
+            width: 400px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            color: rgb(248, 244, 244);
+            font-size: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        .radio-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 5px;
+        }
+
+        .checkbox {
+            margin-top: 10px;
+            font-weight: normal;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #5a67d8;
+        }
+   .form-box {
+    background-image: url("image2.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 90%;
+    max-width: 420px;
+
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    color: white;
+}
+.slider {
+    overflow: hidden;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.slide-track {
+    display: flex;
+    width: calc(200px * 8);
+    animation: scroll 20s linear infinite;
+}
+
+.slide-track img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    margin-right: 10px;
+    border-radius: 8px;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+::placeholder {
+    color: #ff4d4d;   /* Spider-Man red */
+    font-style: italic;
+    opacity: 0.9;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ff4d4d;
+}
+input::placeholder,
+textarea::placeholder {
+    color: #ff2e2e;                 /* Spider-Man red */
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.85;
+    text-shadow: 0 0 6px rgba(30,64,175,0.8);
+    transition: opacity 0.3s ease;
+}
+
+input:focus::placeholder,
+textarea:focus::placeholder {
+    opacity: 0.3;
+}
+.spider-select {
+    background: linear-gradient(135deg, #1e40af, #7f1d1d);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.spider-select option {
+    background: #020617;
+    color: #f8fafc;
+    font-weight: bold;
+}
+input, textarea, select {
+    border-bottom: 2px solid transparent;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-bottom: 2px solid #ff2e2e;
+}
+
+
+    </style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Feedback Form</h2>
+    <h2>How Was The movie?</h2>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number">
+
+        <label>Age</label>
+        <input type="number" placeholder="Enter your age">
+       
+        <label>Gender</label>
+        <select>
+           <option value="" disabled selected>Enter your choice</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+       <label>Favorite Character.. </label>
+        <select>
+            <option value="" disabled selected>Enter your choice</option>
+            <option>Spider Man </option>
+            <option>Gwen</option>
+            <option>Herry Osborn</option>
+            <option>Electro</option>
+            <option>DR. Octavious</option>
+        </select>
+        <label>Overall Experience</label>
+        <select>
+         <option value="" disabled selected>Enter your choice</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select>
+
+        <label>Rate The movie</label>
+<div class="radio-group">
+    <label><input type="radio" name="rate"> 1 😭</label>
+    <label><input type="radio" name="rate"> 2 😓</label>
+    <label><input type="radio" name="rate"> 3 😐</label>
+    <label><input type="radio" name="rate"> 4 😎</label>
+    <label><input type="radio" name="rate"> 5 🥳</label>
+</div>
+<div class="slider">
+    <div class="slide-track">
+        <img src="image4.jpg">
+        <img src="image5.jpg">
+        <img src="image6.jpg">
+        <img src="image7.jpg">
+        <img src="image4.jpg">
+        <img src="image5.jpg">
+        <img src="image6.jpg">
+        <img src="image7.jpg">
+    </div>
+</div>
+
+
+
+        <label>Suggestions</label>
+        <textarea placeholder="Share your Experience about movie...."></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</div>
+
+</body>
+</html>
